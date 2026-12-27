@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Aksi bell">
+<path d="M0 8C0 3.58172 3.58172 0 8 0H36C40.4183 0 44 3.58172 44 8V36C44 40.4183 40.4183 44 36 44H8C3.58172 44 0 40.4183 0 36V8Z" fill="white"/>
+<g id="Ikon bell">
+<path id="Vector" d="M20.25 29.875H23.75M27.25 18.5C27.25 17.1076 26.6969 15.7723 25.7123 14.7877C24.7277 13.8031 23.3924 13.25 22 13.25C20.6076 13.25 19.2723 13.8031 18.2877 14.7877C17.3031 15.7723 16.75 17.1076 16.75 18.5C16.75 25.5 14.125 25.5 14.125 26.375H29.875C29.875 25.5 27.25 25.5 27.25 18.5Z" stroke-width="1.575" stroke-linecap="round" stroke-linejoin="round" stroke="#182334"/>
+</g>
+<circle id="Belum dibaca" cx="37" cy="10" r="3" fill="#387FE9"/>
+<circle id="Tiket baru belum dibaca" cx="37" cy="10" r="3" fill="#387FE9"/>
+</g>
+</svg>

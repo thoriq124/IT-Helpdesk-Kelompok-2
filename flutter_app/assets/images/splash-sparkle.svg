@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sparkle" opacity="0">
+<g id="Kilau kiri" clip-path="url(#clip0_0_20)">
+<path id="Vector" d="M105 359.667C105.756 363.8 108.2 366.244 112.333 367C108.2 367.756 105.756 370.2 105 374.333C104.244 370.2 101.8 367.756 97.6667 367C101.8 366.244 104.244 363.8 105 359.667Z" fill="#7DB8F4"/>
+</g>
+<g id="Kilau atas" clip-path="url(#clip1_0_20)">
+<path id="Vector_2" d="M236 307.417C236.472 310 238 311.528 240.583 312C238 312.472 236.472 314 236 316.583C235.528 314 234 312.472 231.417 312C234 311.528 235.528 310 236 307.417Z" fill="#86CFF0"/>
+</g>
+<g id="Kilau kanan" clip-path="url(#clip2_0_20)">
+<path id="Vector_3" d="M316.5 341.625C317.208 345.5 319.5 347.792 323.375 348.5C319.5 349.208 317.208 351.5 316.5 355.375C315.792 351.5 313.5 349.208 309.625 348.5C313.5 347.792 315.792 345.5 316.5 341.625Z" fill="#56BCEB"/>
+</g>
+<circle id="Titik kiri" cx="115" cy="339" r="2" fill="#9ADBF4"/>
+<circle id="Titik kanan" cx="313" cy="381" r="2" fill="#A0D8F7"/>
+</g>
+<defs>
+<clipPath id="clip0_0_20">
+<rect width="16" height="16" fill="white" transform="translate(97 359)"/>
+</clipPath>
+<clipPath id="clip1_0_20">
+<rect width="10" height="10" fill="white" transform="translate(231 307)"/>
+</clipPath>
+<clipPath id="clip2_0_20">
+<rect width="15" height="15" fill="white" transform="translate(309 341)"/>
+</clipPath>
+</defs>
+</svg>

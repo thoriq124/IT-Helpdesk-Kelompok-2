@@ -1,0 +1,9 @@
+# Protect uploaded images from direct unauthenticated Apache access.
+# Images must be fetched through the authenticated /files/{filename} endpoint.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

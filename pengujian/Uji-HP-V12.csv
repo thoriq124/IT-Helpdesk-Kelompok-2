@@ -1,0 +1,24 @@
+Kode;Peran;Langkah;Hasil yang diharapkan;Hasil aktual;Bukti
+F1;Karyawan;Daftar dengan divisi dan login;Akun Karyawan aktif dan bisa logout;;
+F1;Karyawan;Ulang email atau masukkan konfirmasi berbeda;Ditolak;;
+F2;Admin;Tambah kategori kemudian cari dan edit;Nama baru terlihat;;
+F2;Admin;Tambah aset beserta foto dan edit lokasi;Detail serta foto tampil setelah dibuka lagi;;
+F2;Admin;Hapus kategori yang digunakan;Ditolak tanpa merusak aset;;
+F2;Admin;Hapus aset uji tanpa tiket lalu kategori uji;Keduanya hilang dari daftar;;
+F2;Admin;Buka Divisi;Daftar referensi tanpa tombol ubah;;
+F3;Karyawan A;Buat tiket dengan kategori aset dan foto;Status Dibuka serta nama dan tanggal terlihat;;
+F3;Karyawan B;Cari nomor tiket A;Tidak muncul;;
+F3;Admin;Verifikasi lalu tugaskan;Status Ditangani;;
+F3;Teknisi;Coba selesaikan sebelum mulai;Tombol belum tersedia;;
+F3;Teknisi dan Admin;Alihkan ke Teknisi lain;Status tetap Ditangani;;
+F3;Teknisi baru;Konfirmasi mulai dan ajukan solusi dengan bukti;Perlu persetujuan Admin;;
+F3;Admin;Buka detail dan setujui;Selesai dan tidak bisa ditugaskan ulang;;
+F3;Karyawan A;Buka tiket tadi;Riwayat dan solusi terbaca;;
+F4;Admin;Cari nomor tiket;Hasil sesuai;;
+F5;Admin;Bandingkan angka dashboard dengan daftar per status;Jumlah sesuai;;
+F6;Karyawan;Buka ulang detail tiket dari HP;Foto tersimpan dan dapat diperbesar;;
+T1;Semua;Periksa login profil beranda daftar form dan detail;Navigasi konsisten dan tidak terpotong;;
+T2;Karyawan;Tutup dan buka ulang dengan kuota;Tiket tetap tersimpan;;
+T3;Karyawan;Kirim form kosong dan cari data acak;Validasi dan pesan kosong tampil;;
+T4;Semua;Tutup penuh tanpa logout lalu buka dengan internet;Sesi valid kembali ke dashboard;;
+T4;Semua;Logout tutup dan buka ulang;Kembali ke login;;
