@@ -23,6 +23,13 @@ class _KaryawanShellState extends State<KaryawanShell> {
   String _summaryFilter = 'total'; // total | Menunggu | Diproses | Selesai
   String _listFilter = 'Semua';
   String _searchQuery = '';
+  final _searchController = TextEditingController();
+
+  @override
+  void dispose() {
+    _searchController.dispose();
+    super.dispose();
+  }
 
   Future<void> _openCreateTicket() async {
     try {
@@ -140,14 +147,11 @@ class _KaryawanShellState extends State<KaryawanShell> {
 
   Widget _buildDashboard(AppProvider app, AppUser user) {
     final totalCount = app.counts['total'] ?? app.tickets.length;
-    final waitingCount =
-        app.counts['waiting'] ??
+    final waitingCount = app.counts['waiting'] ??
         app.tickets.where((t) => t.status == 'Menunggu').length;
-    final processCount =
-        app.counts['in_progress'] ??
+    final processCount = app.counts['in_progress'] ??
         app.tickets.where((t) => t.status == 'Diproses').length;
-    final doneCount =
-        app.counts['done'] ??
+    final doneCount = app.counts['done'] ??
         app.tickets.where((t) => t.status == 'Selesai').length;
     final filtered = _filteredSummary(app.tickets);
 
@@ -234,9 +238,8 @@ class _KaryawanShellState extends State<KaryawanShell> {
               TextButton(
                 onPressed: () {
                   setState(() {
-                    _listFilter = _summaryFilter == 'total'
-                        ? 'Semua'
-                        : _summaryFilter;
+                    _listFilter =
+                        _summaryFilter == 'total' ? 'Semua' : _summaryFilter;
                     _activeTab = 'tickets';
                   });
                 },
@@ -264,9 +267,7 @@ class _KaryawanShellState extends State<KaryawanShell> {
                   'Buat laporan baru jika Anda mengalami kendala perangkat atau aplikasi.',
             )
           else
-            ...filtered
-                .take(6)
-                .map(
+            ...filtered.take(6).map(
                   (t) => Padding(
                     padding: const EdgeInsets.only(bottom: 10),
                     child: TicketListCard(
@@ -286,8 +287,7 @@ class _KaryawanShellState extends State<KaryawanShell> {
     final filtered = app.tickets.where((t) {
       final matchStatus = _listFilter == 'Semua' || t.status == _listFilter;
       final q = _searchQuery.trim().toLowerCase();
-      final matchQuery =
-          q.isEmpty ||
+      final matchQuery = q.isEmpty ||
           t.title.toLowerCase().contains(q) ||
           t.ticketNumber.toLowerCase().contains(q) ||
           t.category.toLowerCase().contains(q);
@@ -309,10 +309,21 @@ class _KaryawanShellState extends State<KaryawanShell> {
           ),
           const SizedBox(height: 12),
           TextField(
+            controller: _searchController,
             onChanged: (v) => setState(() => _searchQuery = v),
             decoration: InputDecoration(
               hintText: 'Cari nomor tiket, kendala, atau kategori...',
               prefixIcon: const Icon(Icons.search_rounded, size: 20),
+              suffixIcon: _searchQuery.isNotEmpty
+                  ? IconButton(
+                      tooltip: 'Hapus pencarian',
+                      icon: const Icon(Icons.close_rounded),
+                      onPressed: () {
+                        _searchController.clear();
+                        setState(() => _searchQuery = '');
+                      },
+                    )
+                  : null,
               filled: true,
               fillColor: Colors.white,
               contentPadding: const EdgeInsets.symmetric(vertical: 12),
@@ -479,9 +490,8 @@ class _CreateTicketScreenState extends State<CreateTicketScreen> {
   @override
   Widget build(BuildContext context) {
     final app = context.watch<AppProvider>();
-    final filteredDevices = app.devices
-        .where((d) => d.categoryId == _categoryId)
-        .toList();
+    final filteredDevices =
+        app.devices.where((d) => d.categoryId == _categoryId).toList();
 
     return Scaffold(
       backgroundColor: AppColors.canvas,
